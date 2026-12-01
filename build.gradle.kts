@@ -10,7 +10,7 @@ buildscript {
                 "org.bouncycastle:bcutil-jdk18on:1.87", // kept aligned with bcprov/bcpkix
                 "org.bitbucket.b_c:jose4j:0.9.7", // CVE-2024-29371
                 "org.jdom:jdom2:2.0.6.1", // CVE-2021-33813
-                "org.apache.commons:commons-lang3:3.21.0", // CVE-2025-48924
+                "org.apache.commons:commons-lang3:3.22.0", // CVE-2025-48924
                 "org.apache.httpcomponents:httpclient:4.5.14", // CVE-2020-13956
                 "com.google.guava:guava:33.8.0-android", // CVE-2026-102554
                 "org.freemarker:freemarker:2.3.35", // CVE-2026-84939 / GHSA-27j2-h3m2-8237 (Kover HTML reporter)
@@ -34,7 +34,7 @@ allprojects {
         "org.bouncycastle:bcutil-jdk18on" to "1.87", // kept aligned with bcprov/bcpkix
         "org.bitbucket.b_c:jose4j" to "0.9.7", // CVE-2024-29371
         "org.jdom:jdom2" to "2.0.6.1", // CVE-2021-33813
-        "org.apache.commons:commons-lang3" to "3.21.0", // CVE-2025-48924
+        "org.apache.commons:commons-lang3" to "3.22.0", // CVE-2025-48924
         "org.apache.httpcomponents:httpclient" to "4.5.14", // CVE-2020-13956
         "com.google.guava:guava" to "33.7.2", // CVE-2026-102554
         "org.freemarker:freemarker" to "2.3.35", // CVE-2026-84939 / GHSA-27j2-h3m2-8237
