@@ -25,7 +25,10 @@ val ciVersionName = providers.environmentVariable("TELLO_VERSION_NAME").orNull
 
 android {
     namespace = "com.drone.tellopilot"
-    compileSdk = 37
+    // Compose 1.13 (BOM 2026.11) requires compiling against API 37.1 or later.
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         applicationId = "com.drone.tellopilot"
